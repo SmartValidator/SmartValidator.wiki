@@ -2,7 +2,10 @@
 
 - prerequisities 
     - Java 8, maven
-    - on Ubuntu 17.10: apt-get install oracle-java8-installer maven
+    - on Ubuntu 17.10:
+    ```
+    apt-get install oracle-java8-installer maven
+    ```
 
 - download sources from git: https://github.com/tmshlvck/smart-validator.git
 - or download sources in zip archive:
